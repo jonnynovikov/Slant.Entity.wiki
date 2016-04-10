@@ -1,8 +1,6 @@
 **[[Home]]**
 
-**[[About-NSpectator]]**<br/>
 **[[Summary]]**<br/>
-**[[License]]**<br/>
 
 **Getting Started**
   * [[Installation]]
@@ -12,3 +10,5 @@
   * [[Using DbContextScope]]
   
 **[[Contributing]]**<br/>
+
+**[[License]]**

@@ -1,1 +1,6 @@
-Welcome to the Slant.Entity wiki!
+Slant.Entity documentation
+
+### Must-read sections
+
+ * [[Using LINQ Extensions]]
+ * [[Using DbContextScope]]
