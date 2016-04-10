@@ -1,7 +1,5 @@
 **[[Home]]**
 
-**[[Summary]]**<br/>
-
 **Getting Started**
   * [[Installation]]
 
