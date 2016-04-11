@@ -1,5 +1,3 @@
-<h2>Slant.Entity license</h2>
-
 <h3>The MIT License (MIT)</h3>
 
 <p>Copyright (c) 2014 Mehdi El Gueddari</p>
